@@ -2,13 +2,13 @@ import sys
 
 def get_path(n, m):
     path = ""
-    current = 1
+    a = 1 
 
     while True:
-        path = path + str(current)
-        current = (current + m - 2) % n + 1
+        path = path + str(a)
+        a = (a + m - 2) % n + 1
 
-        if current == 1:
+        if a == 1:
             break
 
     return path
